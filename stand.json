@@ -1,621 +1,678 @@
 {
- "bijgewerkt": "2026-12-04",
- "maanden": [
-  {
-   "maand": "2026-10",
-   "reviews": 29,
-   "gemiddeld": 4.9,
-   "ranglijst": [
+  "bijgewerkt": "2026-12-14",
+  "maanden": [
     {
-     "naam": "Don",
-     "reviews": 12
+      "maand": "2026-10",
+      "reviews": 29,
+      "gemiddeld": 4.9,
+      "ranglijst": [
+        {
+          "naam": "Don",
+          "reviews": 12
+        },
+        {
+          "naam": "Jan",
+          "reviews": 11
+        },
+        {
+          "naam": "Mido",
+          "reviews": 11
+        },
+        {
+          "naam": "Abdoellah",
+          "reviews": 9
+        },
+        {
+          "naam": "Zizo",
+          "reviews": 9
+        },
+        {
+          "naam": "Abdoel",
+          "reviews": 6
+        },
+        {
+          "naam": "Rudy",
+          "reviews": 5
+        },
+        {
+          "naam": "Ehsane",
+          "reviews": 4
+        },
+        {
+          "naam": "Mo",
+          "reviews": 4
+        },
+        {
+          "naam": "Sam",
+          "reviews": 4
+        },
+        {
+          "naam": "Andy",
+          "reviews": 3
+        },
+        {
+          "naam": "Soentje",
+          "reviews": 3
+        },
+        {
+          "naam": "Mamdouh",
+          "reviews": 2
+        },
+        {
+          "naam": "John",
+          "reviews": 1
+        },
+        {
+          "naam": "Vriend Don",
+          "reviews": 1
+        }
+      ],
+      "quotes": [
+        {
+          "van": "Daniël",
+          "datum": "2026-10-30",
+          "sterren": 5,
+          "tekst": "Ze waren op tijd, werkten netjes en nauwkeurig en hebben hard doorgewerkt. Team Mo",
+          "team": [
+            "Abdoellah",
+            "Mo",
+            "Mido",
+            "Zizo"
+          ]
+        },
+        {
+          "van": "Selly",
+          "datum": "2026-10-30",
+          "sterren": 5,
+          "tekst": "Rudy, Jan, and Don did excellent work",
+          "team": [
+            "Don",
+            "Jan",
+            "Rudy"
+          ]
+        },
+        {
+          "van": "Maria",
+          "datum": "2026-10-29",
+          "sterren": 5,
+          "tekst": "Great Service! Team Mo",
+          "team": [
+            "Mo",
+            "Abdoel",
+            "Mido"
+          ]
+        },
+        {
+          "van": "Andrea",
+          "datum": "2026-10-28",
+          "sterren": 5,
+          "tekst": "Everything went very well. They were very kind, quick, and careful with everything. Mo, Zizo, and Midi were amazing workers.",
+          "team": [
+            "Mo",
+            "Mido",
+            "Zizo"
+          ]
+        },
+        {
+          "van": "Roland",
+          "datum": "2026-10-27",
+          "sterren": 5,
+          "tekst": "My heroes for the day are Mo, Mido, and Ihassan. Awesome service.",
+          "team": [
+            "Mo",
+            "Mido",
+            "Ehsane"
+          ]
+        },
+        {
+          "van": "Wess",
+          "datum": "2026-10-26",
+          "sterren": 5,
+          "tekst": "Jan Don Mido en Zizo Jongens hebben hard gewerkt Meer dan top!!!",
+          "team": [
+            "Don",
+            "Jan",
+            "Mido",
+            "Zizo"
+          ]
+        },
+        {
+          "van": "Leta",
+          "datum": "2026-10-26",
+          "sterren": 5,
+          "tekst": "Fantastische service. Duidelijke communicatie. De verhuizers waren snel, vriendelijk en zeer voorzichtig met de spullen.",
+          "team": [
+            "Abdoellah",
+            "Mamdouh"
+          ]
+        },
+        {
+          "van": "Sabine",
+          "datum": "2026-10-25",
+          "sterren": 5,
+          "tekst": "Ontzettend tevreden over team Sam! … Ze waren snel en vriendelijk … Echte toppers!",
+          "team": [
+            "Sam",
+            "Abdoellah",
+            "Abdoel",
+            "Mido"
+          ]
+        },
+        {
+          "van": "Jaimie",
+          "datum": "2026-10-25",
+          "sterren": 5,
+          "tekst": "Very proffesional, friendly and helpful!",
+          "team": [
+            "Don",
+            "Jan"
+          ]
+        },
+        {
+          "van": "Jasmijn",
+          "datum": "2026-10-24",
+          "sterren": 5,
+          "tekst": "Don, Andy en Jan hebben geweldig werk verricht. Ze zijn gezellig, behulpzaam en grappig. Zeker een aanrader!",
+          "team": [
+            "Don",
+            "Andy",
+            "Jan"
+          ]
+        },
+        {
+          "van": "Mirjam",
+          "datum": "2026-10-23",
+          "sterren": 5,
+          "tekst": "Bij deze wil ik een zeer goede recensie geven voor team Zizo and Mido and aphi",
+          "team": [
+            "Zizo",
+            "Mido",
+            "Abdoellah"
+          ]
+        },
+        {
+          "van": "Mary",
+          "datum": "2026-10-23",
+          "sterren": 5,
+          "tekst": "Wat een toppers!!! Vriendelijk, behulpzaam, netjes werk geleverd, en snel! Bedankt Sonnetje, Don en Jan",
+          "team": [
+            "Don",
+            "Jan",
+            "Abdoel",
+            "Soentje"
+          ]
+        },
+        {
+          "van": "Anneke",
+          "datum": "2026-10-20",
+          "sterren": 5,
+          "tekst": "Super leuk team die razendsnel hebben ingepakt en uitgepakt. Zo blij met deze ervaring dat ik ze weer boek voor de volgende verhuizing.",
+          "team": [
+            "Don",
+            "Rudy",
+            "Soentje"
+          ]
+        },
+        {
+          "van": "Anita",
+          "datum": "2026-10-19",
+          "sterren": 4,
+          "tekst": "De verhuizers waren kundig en vriendelijk en werkten hard, ook al hadden ze al een lange dag gehad",
+          "team": [
+            "Jan",
+            "Don"
+          ]
+        },
+        {
+          "van": "Ron",
+          "datum": "2026-10-19",
+          "sterren": 4,
+          "tekst": "De drie hardwerkende mannen pakten alles snel in en zonder problemen afgeleverd op nieuwe adres. Prima geregeld!",
+          "team": [
+            "Don",
+            "Jan",
+            "Abdoel"
+          ]
+        },
+        {
+          "van": "Navid",
+          "datum": "2026-10-19",
+          "sterren": 5,
+          "tekst": "They did fast and good. I am satisfied. Thanks Don Jan and abdoel",
+          "team": [
+            "Don",
+            "Jan",
+            "Abdoel"
+          ]
+        },
+        {
+          "van": "Simos",
+          "datum": "2026-10-17",
+          "sterren": 5,
+          "tekst": "Really amazing service and great guys. Even after 12 hours of moving they were cheerful understanding and helpful!",
+          "team": [
+            "Andy",
+            "Abdoellah",
+            "Abdoel",
+            "Mido",
+            "Zizo"
+          ]
+        },
+        {
+          "van": "Shaun",
+          "datum": "2026-10-17",
+          "sterren": 5,
+          "tekst": "Topperss goed en netjes gewerkt. Zelfs extra's waren geen probleem.",
+          "team": [
+            "Don",
+            "Jan",
+            "Rudy"
+          ]
+        },
+        {
+          "van": "Sergey",
+          "datum": "2026-10-17",
+          "sterren": 5,
+          "tekst": "Don Jan Rudy did an awesome job. Packing everything quick and efficient",
+          "team": [
+            "Don",
+            "Jan",
+            "Rudy"
+          ]
+        },
+        {
+          "van": "Gianluca",
+          "datum": "2026-10-15",
+          "sterren": 5,
+          "tekst": "Amazing service from team Sam, very efficient and nice people",
+          "team": [
+            "Sam",
+            "Mido"
+          ]
+        },
+        {
+          "van": "Monique",
+          "datum": "2026-10-13",
+          "sterren": 5,
+          "tekst": "Daly heeft dit TOP gedaan. Uitermate vriendelijk en ook bereid net iets extra's te doen.",
+          "team": [
+            "Don",
+            "Jan",
+            "Vriend Don",
+            "Rudy"
+          ]
+        },
+        {
+          "van": "Mary-Ann",
+          "datum": "2026-10-11",
+          "sterren": 5,
+          "tekst": "Team Ap van Daly verhuizing waren echt TOP!!! Alles is goed gegaan, geordend en efficiënt.",
+          "team": [
+            "Abdoellah",
+            "Zizo",
+            "John"
+          ]
+        },
+        {
+          "van": "Mary",
+          "datum": "2026-10-11",
+          "sterren": 5,
+          "tekst": "Heel tevreden, netjes en voorzichtig gewerkt. Luisterden ook goed naar mijn aanwijzingen.",
+          "team": [
+            "Sam",
+            "Mido",
+            "Ehsane"
+          ]
+        },
+        {
+          "van": "Jennifer",
+          "datum": "2026-10-09",
+          "sterren": 5,
+          "tekst": "The team was super efficient, friendly and professional. Wrapped everything safely and it arrived in great condition.",
+          "team": [
+            "Sam",
+            "Ehsane",
+            "Mido"
+          ]
+        },
+        {
+          "van": "Glenn",
+          "datum": "2026-10-05",
+          "sterren": 5,
+          "tekst": "Friendly, professional, helpful, solution oriented, job was finished within time slot.",
+          "team": [
+            "Abdoellah",
+            "Zizo",
+            "Mamdouh"
+          ]
+        },
+        {
+          "van": "Derk",
+          "datum": "2026-10-02",
+          "sterren": 5,
+          "tekst": "Leuke gasten, team Appie, werken hard en handig!",
+          "team": [
+            "Abdoellah",
+            "Ehsane",
+            "Zizo"
+          ]
+        },
+        {
+          "van": "Lisette",
+          "datum": "2026-10-02",
+          "sterren": 5,
+          "tekst": "Super fijn verhuisd met deze boys Andy Soentje! Dank jullie wel!",
+          "team": [
+            "Andy",
+            "Soentje"
+          ]
+        },
+        {
+          "van": "Mano",
+          "datum": "2026-10-01",
+          "sterren": 5,
+          "tekst": "Appie en Zizo waren echt een topteam: hardwerkend, netjes en altijd met een glimlach.",
+          "team": [
+            "Abdoellah",
+            "Zizo"
+          ]
+        }
+      ]
     },
     {
-     "naam": "Jan",
-     "reviews": 11
+      "maand": "2026-11",
+      "reviews": 14,
+      "gemiddeld": 4.9,
+      "ranglijst": [
+        {
+          "naam": "Don",
+          "reviews": 8
+        },
+        {
+          "naam": "Nanito",
+          "reviews": 7
+        },
+        {
+          "naam": "Mido",
+          "reviews": 6
+        },
+        {
+          "naam": "Jan",
+          "reviews": 5
+        },
+        {
+          "naam": "Mo",
+          "reviews": 5
+        },
+        {
+          "naam": "Zizo",
+          "reviews": 3
+        },
+        {
+          "naam": "Abdoel",
+          "reviews": 2
+        },
+        {
+          "naam": "Abdoellah",
+          "reviews": 2
+        },
+        {
+          "naam": "Ahmed (vriend Mido)",
+          "reviews": 1
+        },
+        {
+          "naam": "Andy",
+          "reviews": 1
+        },
+        {
+          "naam": "Ehsane",
+          "reviews": 1
+        },
+        {
+          "naam": "Sam",
+          "reviews": 1
+        }
+      ],
+      "quotes": [
+        {
+          "van": "Dominik",
+          "datum": "2026-11-29",
+          "sterren": 5,
+          "tekst": "Team Sam, very well done, everything as desired and expected.",
+          "team": [
+            "Sam",
+            "Mido"
+          ]
+        },
+        {
+          "van": "Nicholas",
+          "datum": "2026-11-29",
+          "sterren": 5,
+          "tekst": "Team Mido and his team were great. Spoke great English, polite, careful with my things and quick!",
+          "team": [
+            "Abdoellah",
+            "Zizo",
+            "Mido"
+          ]
+        },
+        {
+          "van": "Britt",
+          "datum": "2026-11-29",
+          "sterren": 5,
+          "tekst": "Received excellent help from The Don, Mr. Alex, Mo & Abdul.",
+          "team": [
+            "Don",
+            "Nanito",
+            "Mo",
+            "Abdoel"
+          ]
+        },
+        {
+          "van": "Jolanda",
+          "datum": "2026-11-27",
+          "sterren": 4,
+          "tekst": "Very satisfied with the 4 movers who moved our belongings carefully.",
+          "team": [
+            "Andy",
+            "Mo",
+            "Abdoellah",
+            "Zizo"
+          ]
+        },
+        {
+          "van": "Angelina",
+          "datum": "2026-11-26",
+          "sterren": 5,
+          "tekst": "Alex, Don and Jan, they really know what they're doing. Good work done.",
+          "team": [
+            "Nanito",
+            "Don",
+            "Jan"
+          ]
+        },
+        {
+          "van": "Andris",
+          "datum": "2026-11-19",
+          "sterren": 5,
+          "tekst": "Alex, Jan, Don were great. Was pleasure to have business with them",
+          "team": [
+            "Don",
+            "Jan",
+            "Nanito"
+          ]
+        },
+        {
+          "van": "Tommy",
+          "datum": "2026-11-17",
+          "sterren": 4,
+          "tekst": "Very satisfied with the move by Don and Alex. They worked neatly.",
+          "team": [
+            "Don",
+            "Nanito"
+          ]
+        },
+        {
+          "van": "Jimmy",
+          "datum": "2026-11-14",
+          "sterren": 5,
+          "tekst": "Jan, Don, and Alex are top-notch, delivered class work",
+          "team": [
+            "Don",
+            "Jan",
+            "Nanito"
+          ]
+        },
+        {
+          "van": "Trey",
+          "datum": "2026-11-14",
+          "sterren": 5,
+          "tekst": "Great work delivered. Worked clearly, friendly, and quickly.",
+          "team": [
+            "Don",
+            "Jan",
+            "Nanito"
+          ]
+        },
+        {
+          "van": "Kores",
+          "datum": "2026-11-13",
+          "sterren": 5,
+          "tekst": "Don Jan and Alex did a good job, I was super happy with them.",
+          "team": [
+            "Don",
+            "Jan",
+            "Nanito"
+          ]
+        },
+        {
+          "van": "Wim",
+          "datum": "2026-11-11",
+          "sterren": 5,
+          "tekst": "The move went very quickly and smoothly. Team Mo is highly recommended.",
+          "team": [
+            "Mo",
+            "Mido",
+            "Zizo"
+          ]
+        },
+        {
+          "van": "Alexander",
+          "datum": "2026-11-09",
+          "sterren": 5,
+          "tekst": "Good company and very efficient team Mo",
+          "team": [
+            "Mo",
+            "Mido",
+            "Ehsane"
+          ]
+        },
+        {
+          "van": "Zachery",
+          "datum": "2026-11-07",
+          "sterren": 5,
+          "tekst": "Received good help, happy with the move, Team Mo",
+          "team": [
+            "Mo",
+            "Mido",
+            "Abdoel"
+          ]
+        },
+        {
+          "van": "Monica",
+          "datum": "2026-11-03",
+          "sterren": 5,
+          "tekst": "Great movers, professional, nice, customer-friendly, thanks to team Don!!!",
+          "team": [
+            "Don",
+            "Mido",
+            "Ahmed (vriend Mido)"
+          ]
+        }
+      ]
     },
     {
-     "naam": "Mido",
-     "reviews": 11
-    },
-    {
-     "naam": "Abdoellah",
-     "reviews": 9
-    },
-    {
-     "naam": "Zizo",
-     "reviews": 9
-    },
-    {
-     "naam": "Abdoel",
-     "reviews": 6
-    },
-    {
-     "naam": "Rudy",
-     "reviews": 5
-    },
-    {
-     "naam": "Ehsane",
-     "reviews": 4
-    },
-    {
-     "naam": "Mo",
-     "reviews": 4
-    },
-    {
-     "naam": "Sam",
-     "reviews": 4
-    },
-    {
-     "naam": "Andy",
-     "reviews": 3
-    },
-    {
-     "naam": "Soentje",
-     "reviews": 3
-    },
-    {
-     "naam": "Mamdouh",
-     "reviews": 2
-    },
-    {
-     "naam": "John",
-     "reviews": 1
-    },
-    {
-     "naam": "Vriend Don",
-     "reviews": 1
+      "maand": "2026-12",
+      "reviews": 5,
+      "gemiddeld": 5.0,
+      "ranglijst": [
+        {
+          "naam": "Mido",
+          "reviews": 4
+        },
+        {
+          "naam": "Abdoellah",
+          "reviews": 2
+        },
+        {
+          "naam": "Mo",
+          "reviews": 2
+        },
+        {
+          "naam": "Andy",
+          "reviews": 1
+        },
+        {
+          "naam": "Ehsane",
+          "reviews": 1
+        },
+        {
+          "naam": "Zizo",
+          "reviews": 1
+        }
+      ],
+      "quotes": [
+        {
+          "van": "Michel",
+          "datum": "2026-12-14",
+          "sterren": 5,
+          "tekst": "Team Appie did a fantastic job",
+          "team": [
+            "Abdoellah",
+            "Mido"
+          ]
+        },
+        {
+          "van": "Remon",
+          "datum": "2026-12-09",
+          "sterren": 5,
+          "tekst": "My mother's move was helped very quickly; great movers led by Andy, real…",
+          "team": [
+            "Andy",
+            "Zizo"
+          ]
+        },
+        {
+          "van": "Bassem",
+          "datum": "2026-12-07",
+          "sterren": 5,
+          "tekst": "Fantastic team (Abdullah and Mido) very helpful and supportive.",
+          "team": [
+            "Abdoellah",
+            "Mido"
+          ]
+        },
+        {
+          "van": "John",
+          "datum": "2026-12-06",
+          "sterren": 5,
+          "tekst": "Very knowledgeable and professional. Nice and friendly. Team Mo",
+          "team": [
+            "Mo",
+            "Mido",
+            "Ehsane"
+          ]
+        },
+        {
+          "van": "Tannaw",
+          "datum": "2026-12-03",
+          "sterren": 5,
+          "tekst": "Thanks a lot for Team Mo. Amazing guys and very satisfied their moving service.",
+          "team": [
+            "Mo",
+            "Mido"
+          ]
+        }
+      ]
     }
-   ],
-   "quotes": [
-    {
-     "van": "Daniël",
-     "datum": "2026-10-30",
-     "sterren": 5,
-     "tekst": "Ze waren op tijd, werkten netjes en nauwkeurig en hebben hard doorgewerkt. Team Mo",
-     "team": [
-      "Abdoellah",
-      "Mo",
-      "Mido",
-      "Zizo"
-     ]
-    },
-    {
-     "van": "Selly",
-     "datum": "2026-10-30",
-     "sterren": 5,
-     "tekst": "Rudy, Jan, and Don did excellent work",
-     "team": [
-      "Don",
-      "Jan",
-      "Rudy"
-     ]
-    },
-    {
-     "van": "Maria",
-     "datum": "2026-10-29",
-     "sterren": 5,
-     "tekst": "Great Service! Team Mo",
-     "team": [
-      "Mo",
-      "Abdoel",
-      "Mido"
-     ]
-    },
-    {
-     "van": "Andrea",
-     "datum": "2026-10-28",
-     "sterren": 5,
-     "tekst": "Everything went very well. They were very kind, quick, and careful with everything. Mo, Zizo, and Midi were amazing workers.",
-     "team": [
-      "Mo",
-      "Mido",
-      "Zizo"
-     ]
-    },
-    {
-     "van": "Roland",
-     "datum": "2026-10-27",
-     "sterren": 5,
-     "tekst": "My heroes for the day are Mo, Mido, and Ihassan. Awesome service.",
-     "team": [
-      "Mo",
-      "Mido",
-      "Ehsane"
-     ]
-    },
-    {
-     "van": "Wess",
-     "datum": "2026-10-26",
-     "sterren": 5,
-     "tekst": "Jan Don Mido en Zizo Jongens hebben hard gewerkt Meer dan top!!!",
-     "team": [
-      "Don",
-      "Jan",
-      "Mido",
-      "Zizo"
-     ]
-    },
-    {
-     "van": "Leta",
-     "datum": "2026-10-26",
-     "sterren": 5,
-     "tekst": "Fantastische service. Duidelijke communicatie. De verhuizers waren snel, vriendelijk en zeer voorzichtig met de spullen.",
-     "team": [
-      "Abdoellah",
-      "Mamdouh"
-     ]
-    },
-    {
-     "van": "Sabine",
-     "datum": "2026-10-25",
-     "sterren": 5,
-     "tekst": "Ontzettend tevreden over team Sam! … Ze waren snel en vriendelijk … Echte toppers!",
-     "team": [
-      "Sam",
-      "Abdoellah",
-      "Abdoel",
-      "Mido"
-     ]
-    },
-    {
-     "van": "Jaimie",
-     "datum": "2026-10-25",
-     "sterren": 5,
-     "tekst": "Very proffesional, friendly and helpful!",
-     "team": [
-      "Don",
-      "Jan"
-     ]
-    },
-    {
-     "van": "Jasmijn",
-     "datum": "2026-10-24",
-     "sterren": 5,
-     "tekst": "Don, Andy en Jan hebben geweldig werk verricht. Ze zijn gezellig, behulpzaam en grappig. Zeker een aanrader!",
-     "team": [
-      "Don",
-      "Andy",
-      "Jan"
-     ]
-    },
-    {
-     "van": "Mirjam",
-     "datum": "2026-10-23",
-     "sterren": 5,
-     "tekst": "Bij deze wil ik een zeer goede recensie geven voor team Zizo and Mido and aphi",
-     "team": [
-      "Zizo",
-      "Mido",
-      "Abdoellah"
-     ]
-    },
-    {
-     "van": "Mary",
-     "datum": "2026-10-23",
-     "sterren": 5,
-     "tekst": "Wat een toppers!!! Vriendelijk, behulpzaam, netjes werk geleverd, en snel! Bedankt Sonnetje, Don en Jan",
-     "team": [
-      "Don",
-      "Jan",
-      "Abdoel",
-      "Soentje"
-     ]
-    },
-    {
-     "van": "Anneke",
-     "datum": "2026-10-20",
-     "sterren": 5,
-     "tekst": "Super leuk team die razendsnel hebben ingepakt en uitgepakt. Zo blij met deze ervaring dat ik ze weer boek voor de volgende verhuizing.",
-     "team": [
-      "Don",
-      "Rudy",
-      "Soentje"
-     ]
-    },
-    {
-     "van": "Anita",
-     "datum": "2026-10-19",
-     "sterren": 4,
-     "tekst": "De verhuizers waren kundig en vriendelijk en werkten hard, ook al hadden ze al een lange dag gehad",
-     "team": [
-      "Jan",
-      "Don"
-     ]
-    },
-    {
-     "van": "Ron",
-     "datum": "2026-10-19",
-     "sterren": 4,
-     "tekst": "De drie hardwerkende mannen pakten alles snel in en zonder problemen afgeleverd op nieuwe adres. Prima geregeld!",
-     "team": [
-      "Don",
-      "Jan",
-      "Abdoel"
-     ]
-    },
-    {
-     "van": "Navid",
-     "datum": "2026-10-19",
-     "sterren": 5,
-     "tekst": "They did fast and good. I am satisfied. Thanks Don Jan and abdoel",
-     "team": [
-      "Don",
-      "Jan",
-      "Abdoel"
-     ]
-    },
-    {
-     "van": "Simos",
-     "datum": "2026-10-17",
-     "sterren": 5,
-     "tekst": "Really amazing service and great guys. Even after 12 hours of moving they were cheerful understanding and helpful!",
-     "team": [
-      "Andy",
-      "Abdoellah",
-      "Abdoel",
-      "Mido",
-      "Zizo"
-     ]
-    },
-    {
-     "van": "Shaun",
-     "datum": "2026-10-17",
-     "sterren": 5,
-     "tekst": "Topperss goed en netjes gewerkt. Zelfs extra's waren geen probleem.",
-     "team": [
-      "Don",
-      "Jan",
-      "Rudy"
-     ]
-    },
-    {
-     "van": "Sergey",
-     "datum": "2026-10-17",
-     "sterren": 5,
-     "tekst": "Don Jan Rudy did an awesome job. Packing everything quick and efficient",
-     "team": [
-      "Don",
-      "Jan",
-      "Rudy"
-     ]
-    },
-    {
-     "van": "Gianluca",
-     "datum": "2026-10-15",
-     "sterren": 5,
-     "tekst": "Amazing service from team Sam, very efficient and nice people",
-     "team": [
-      "Sam",
-      "Mido"
-     ]
-    },
-    {
-     "van": "Monique",
-     "datum": "2026-10-13",
-     "sterren": 5,
-     "tekst": "Daly heeft dit TOP gedaan. Uitermate vriendelijk en ook bereid net iets extra's te doen.",
-     "team": [
-      "Don",
-      "Jan",
-      "Vriend Don",
-      "Rudy"
-     ]
-    },
-    {
-     "van": "Mary-Ann",
-     "datum": "2026-10-11",
-     "sterren": 5,
-     "tekst": "Team Ap van Daly verhuizing waren echt TOP!!! Alles is goed gegaan, geordend en efficiënt.",
-     "team": [
-      "Abdoellah",
-      "Zizo",
-      "John"
-     ]
-    },
-    {
-     "van": "Mary",
-     "datum": "2026-10-11",
-     "sterren": 5,
-     "tekst": "Heel tevreden, netjes en voorzichtig gewerkt. Luisterden ook goed naar mijn aanwijzingen.",
-     "team": [
-      "Sam",
-      "Mido",
-      "Ehsane"
-     ]
-    },
-    {
-     "van": "Jennifer",
-     "datum": "2026-10-09",
-     "sterren": 5,
-     "tekst": "The team was super efficient, friendly and professional. Wrapped everything safely and it arrived in great condition.",
-     "team": [
-      "Sam",
-      "Ehsane",
-      "Mido"
-     ]
-    },
-    {
-     "van": "Glenn",
-     "datum": "2026-10-05",
-     "sterren": 5,
-     "tekst": "Friendly, professional, helpful, solution oriented, job was finished within time slot.",
-     "team": [
-      "Abdoellah",
-      "Zizo",
-      "Mamdouh"
-     ]
-    },
-    {
-     "van": "Derk",
-     "datum": "2026-10-02",
-     "sterren": 5,
-     "tekst": "Leuke gasten, team Appie, werken hard en handig!",
-     "team": [
-      "Abdoellah",
-      "Ehsane",
-      "Zizo"
-     ]
-    },
-    {
-     "van": "Lisette",
-     "datum": "2026-10-02",
-     "sterren": 5,
-     "tekst": "Super fijn verhuisd met deze boys Andy Soentje! Dank jullie wel!",
-     "team": [
-      "Andy",
-      "Soentje"
-     ]
-    },
-    {
-     "van": "Mano",
-     "datum": "2026-10-01",
-     "sterren": 5,
-     "tekst": "Appie en Zizo waren echt een topteam: hardwerkend, netjes en altijd met een glimlach.",
-     "team": [
-      "Abdoellah",
-      "Zizo"
-     ]
-    }
-   ]
-  },
-  {
-   "maand": "2026-11",
-   "reviews": 14,
-   "gemiddeld": 4.9,
-   "ranglijst": [
-    {
-     "naam": "Don",
-     "reviews": 8
-    },
-    {
-     "naam": "Nanito",
-     "reviews": 7
-    },
-    {
-     "naam": "Mido",
-     "reviews": 6
-    },
-    {
-     "naam": "Jan",
-     "reviews": 5
-    },
-    {
-     "naam": "Mo",
-     "reviews": 5
-    },
-    {
-     "naam": "Zizo",
-     "reviews": 3
-    },
-    {
-     "naam": "Abdoel",
-     "reviews": 2
-    },
-    {
-     "naam": "Abdoellah",
-     "reviews": 2
-    },
-    {
-     "naam": "Ahmed (vriend Mido)",
-     "reviews": 1
-    },
-    {
-     "naam": "Andy",
-     "reviews": 1
-    },
-    {
-     "naam": "Ehsane",
-     "reviews": 1
-    },
-    {
-     "naam": "Sam",
-     "reviews": 1
-    }
-   ],
-   "quotes": [
-    {
-     "van": "Dominik",
-     "datum": "2026-11-29",
-     "sterren": 5,
-     "tekst": "Team Sam, very well done, everything as desired and expected.",
-     "team": [
-      "Sam",
-      "Mido"
-     ]
-    },
-    {
-     "van": "Nicholas",
-     "datum": "2026-11-29",
-     "sterren": 5,
-     "tekst": "Team Mido and his team were great. Spoke great English, polite, careful with my things and quick!",
-     "team": [
-      "Abdoellah",
-      "Zizo",
-      "Mido"
-     ]
-    },
-    {
-     "van": "Britt",
-     "datum": "2026-11-29",
-     "sterren": 5,
-     "tekst": "Received excellent help from The Don, Mr. Alex, Mo & Abdul.",
-     "team": [
-      "Don",
-      "Nanito",
-      "Mo",
-      "Abdoel"
-     ]
-    },
-    {
-     "van": "Jolanda",
-     "datum": "2026-11-27",
-     "sterren": 4,
-     "tekst": "Very satisfied with the 4 movers who moved our belongings carefully.",
-     "team": [
-      "Andy",
-      "Mo",
-      "Abdoellah",
-      "Zizo"
-     ]
-    },
-    {
-     "van": "Angelina",
-     "datum": "2026-11-26",
-     "sterren": 5,
-     "tekst": "Alex, Don and Jan, they really know what they're doing. Good work done.",
-     "team": [
-      "Nanito",
-      "Don",
-      "Jan"
-     ]
-    },
-    {
-     "van": "Andris",
-     "datum": "2026-11-19",
-     "sterren": 5,
-     "tekst": "Alex, Jan, Don were great. Was pleasure to have business with them",
-     "team": [
-      "Don",
-      "Jan",
-      "Nanito"
-     ]
-    },
-    {
-     "van": "Tommy",
-     "datum": "2026-11-17",
-     "sterren": 4,
-     "tekst": "Very satisfied with the move by Don and Alex. They worked neatly.",
-     "team": [
-      "Don",
-      "Nanito"
-     ]
-    },
-    {
-     "van": "Jimmy",
-     "datum": "2026-11-14",
-     "sterren": 5,
-     "tekst": "Jan, Don, and Alex are top-notch, delivered class work",
-     "team": [
-      "Don",
-      "Jan",
-      "Nanito"
-     ]
-    },
-    {
-     "van": "Trey",
-     "datum": "2026-11-14",
-     "sterren": 5,
-     "tekst": "Great work delivered. Worked clearly, friendly, and quickly.",
-     "team": [
-      "Don",
-      "Jan",
-      "Nanito"
-     ]
-    },
-    {
-     "van": "Kores",
-     "datum": "2026-11-13",
-     "sterren": 5,
-     "tekst": "Don Jan and Alex did a good job, I was super happy with them.",
-     "team": [
-      "Don",
-      "Jan",
-      "Nanito"
-     ]
-    },
-    {
-     "van": "Wim",
-     "datum": "2026-11-11",
-     "sterren": 5,
-     "tekst": "The move went very quickly and smoothly. Team Mo is highly recommended.",
-     "team": [
-      "Mo",
-      "Mido",
-      "Zizo"
-     ]
-    },
-    {
-     "van": "Alexander",
-     "datum": "2026-11-09",
-     "sterren": 5,
-     "tekst": "Good company and very efficient team Mo",
-     "team": [
-      "Mo",
-      "Mido",
-      "Ehsane"
-     ]
-    },
-    {
-     "van": "Zachery",
-     "datum": "2026-11-07",
-     "sterren": 5,
-     "tekst": "Received good help, happy with the move, Team Mo",
-     "team": [
-      "Mo",
-      "Mido",
-      "Abdoel"
-     ]
-    },
-    {
-     "van": "Monica",
-     "datum": "2026-11-03",
-     "sterren": 5,
-     "tekst": "Great movers, professional, nice, customer-friendly, thanks to team Don!!!",
-     "team": [
-      "Don",
-      "Mido",
-      "Ahmed (vriend Mido)"
-     ]
-    }
-   ]
-  },
-  {
-   "maand": "2026-12",
-   "reviews": 1,
-   "gemiddeld": 5.0,
-   "ranglijst": [
-    {
-     "naam": "Mido",
-     "reviews": 1
-    },
-    {
-     "naam": "Mo",
-     "reviews": 1
-    }
-   ],
-   "quotes": [
-    {
-     "van": "Tannaw",
-     "datum": "2026-12-03",
-     "sterren": 5,
-     "tekst": "Thanks a lot for Team Mo. Amazing guys and very satisfied their moving service.",
-     "team": [
-      "Mo",
-      "Mido"
-     ]
-    }
-   ]
-  }
- ]
+  ]
 }
